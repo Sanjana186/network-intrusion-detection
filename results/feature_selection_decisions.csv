@@ -1,0 +1,3 @@
+task,reduced_candidate,meets_validation_limits,preferred_feature_count
+Binary,20,True,20
+Multiclass,10,True,10

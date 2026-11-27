@@ -1,0 +1,11 @@
+actual,Normal,Analysis,Backdoor,DoS,Exploits,Fuzzers,Generic,Reconnaissance,Shellcode,Worms
+Normal,21427,1766,1,65,580,11279,1,9,396,4
+Analysis,100,66,210,127,49,0,0,0,0,0
+Backdoor,95,66,259,140,7,3,0,0,9,0
+DoS,129,80,312,799,582,73,1,25,82,2
+Exploits,229,181,532,636,6888,224,2,374,250,14
+Fuzzers,396,131,449,266,212,3827,1,9,510,0
+Generic,14,0,10,64,380,74,16563,2,37,5
+Reconnaissance,4,1,29,52,91,11,0,2055,111,4
+Shellcode,1,0,0,1,2,18,0,2,340,1
+Worms,0,0,0,0,5,1,0,0,2,36
