@@ -1,0 +1,20 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Streamlit credentials
+.streamlit/credentials.toml
+
+# IDE files
+.vscode/
+.idea/
+
+# OS metadata
+Thumbs.db
+.DS_Store
